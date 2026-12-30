@@ -50,26 +50,50 @@ I'm an AIML undergraduate at **BMS College of Engineering, Bengaluru**, interest
 
 ## 🚀 Featured Projects
 
-### NexusAI
-AI-powered resume analysis and interview preparation platform featuring ATS analysis, resume improvement, cover letter generation and mock interview preparation.
+### 1. NexusAI – AI-Powered Application
+An AI-focused project involving backend development and intelligent application workflows.
 
-### SentriMail
-AI-powered complaint management system featuring sentiment analysis, emotion detection, complaint prioritization and automated response generation.
+**Technologies:** Python · FastAPI · REST APIs
 
-### Hand Sign Recognition System
-Dual-language sign recognition system supporting American Sign Language (ASL) and Indian Sign Language (ISL) using Vision Transformers and computer vision.
+🔗 [View Repository](https://github.com/yashkumarbms/NexusAI)
 
+---
+
+### 2. SentriMail – Intelligent Complaint Management System
+An enterprise AI-powered complaint management system featuring sentiment analysis, emotion detection, intelligent complaint triage and automated response generation.
+
+**Technologies:** Python · FastAPI · MongoDB · DistilBERT · DistilRoBERTa · Whisper · FLAN-T5
+
+🔗 [View Repository](https://github.com/yashkumarbms/Sentrimail)
+
+---
+
+### 3. Vision Transformer-Based Dual-Language Hand Sign Recognition
+A hand sign recognition system supporting American Sign Language (ASL) with 26 classes and Indian Sign Language (ISL) with 35 classes using Vision Transformers and SigLIP.
+
+**Technologies:** Python · PyTorch · OpenCV · Vision Transformers · SigLIP
+
+🔗 [View Repository](https://github.com/yashkumarbms/HandSign)
 ---
 
 ## 🎓 Education
 
 **BMS College of Engineering, Bengaluru**
 
-B.E. – Artificial Intelligence & Machine Learning | 2023–2027
+
+
+---
 
 ---
 
 ## 🤝 Connect With Me
 
-- GitHub: [@yashkumarbms](https://github.com/yashkumarbms)
-- LinkedIn: [LinkedIn Profile](https://www.linkedin.com/in/yash-kumar-652126406/)
+<p align="left">
+  <a href="https://www.linkedin.com/in/yash-kumar-652126406/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://github.com/yashkumarbms">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
+
