@@ -1,3 +1,8 @@
+<p align="center">
+  <img src="a_polished_dark_themed_github_readme_style_profil%20(1).png" width="100%" alt="Yash Kumar AI/ML Banner"/>
+</p>
+
+
 # Hey, I'm Yash Kumar 👋
 
 ### Artificial Intelligence & Machine Learning Undergraduate | Aspiring AI Engineer
