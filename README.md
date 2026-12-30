@@ -8,27 +8,45 @@ I'm an AIML undergraduate at **BMS College of Engineering, Bengaluru**, interest
 
 ## 🧠 Technical Skills
 
-**Programming Languages**
-- Python, SQL
+### 💻 Programming Languages
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-**AI & Machine Learning**
-- Machine Learning, Computer Vision, Natural Language Processing (NLP)
-- Vision Transformers (ViT), SigLIP, Convolutional Neural Networks (CNN)
+### 🤖 AI & Machine Learning
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-FF6F00?style=for-the-badge)
+![Deep Learning](https://img.shields.io/badge/Deep_Learning-8E44AD?style=for-the-badge)
+![NLP](https://img.shields.io/badge/NLP-00A67E?style=for-the-badge)
+![Computer Vision](https://img.shields.io/badge/Computer_Vision-0078D4?style=for-the-badge)
+![ViT](https://img.shields.io/badge/Vision_Transformers-6C3483?style=for-the-badge)
+![SigLIP](https://img.shields.io/badge/SigLIP-4285F4?style=for-the-badge)
+![CNN](https://img.shields.io/badge/CNN-E67E22?style=for-the-badge)
 
-**Libraries & Frameworks**
-- PyTorch, OpenCV, Pandas, NumPy
-- Hugging Face Transformers, FastAPI, Flask, CustomTkinter
+### ⚙️ Libraries & Frameworks
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![CustomTkinter](https://img.shields.io/badge/CustomTkinter-3498DB?style=for-the-badge)
 
-**Backend & APIs**
-- REST APIs, API Integration, JWT Authentication
+### 🔌 Backend & APIs
+![REST APIs](https://img.shields.io/badge/REST_APIs-16A085?style=for-the-badge)
+![JWT](https://img.shields.io/badge/JWT_Authentication-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
 
-**Databases**
-- SQLite, MySQL, MongoDB
+### 🗄️ Databases
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 
-**Tools & Technologies**
-- Git, GitHub, Gemini API, Jupyter Notebook, Google Colab, VS Code
-
----
+### 🛠️ Tools & Technologies
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Gemini API](https://img.shields.io/badge/Gemini_API-4285F4?style=for-the-badge)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 ## 🚀 Featured Projects
 
